@@ -35,7 +35,7 @@ variable "labelPrefix" {
 
 variable "region" {
   type        = string
-  default     = "canada central"
+  default     = "canadacentral"
   description = "The Azure region where resources will be deployed."
 }
 
@@ -60,7 +60,8 @@ resource "azurerm_public_ip" "public_ip" {
   name                = "${var.labelPrefix}-public-ip"
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
-  allocation_method   = "Dynamic"
+  allocation_method   = "Static"
+  sku                 = "Standard"
 }
 
 # ─────────────────────────────────────────────
