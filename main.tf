@@ -35,7 +35,7 @@ variable "labelPrefix" {
 
 variable "region" {
   type        = string
-  default     = "eastus"
+  default     = "canada central"
   description = "The Azure region where resources will be deployed."
 }
 
